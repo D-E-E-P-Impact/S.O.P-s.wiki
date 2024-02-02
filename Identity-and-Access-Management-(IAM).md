@@ -1,4 +1,4 @@
-Standard Operating Procedure (SOP) for Identity and Access Management (IAM)
+ Identity and Access Management (IAM)
 1. Purpose
 This document outlines the standard operating procedures for managing identities and access rights within [Organization Name]. It aims to ensure that all access to information systems is authorized, controlled, and monitored to protect against unauthorized access, data breaches, and to comply with relevant regulations and standards.
 2. Scope
