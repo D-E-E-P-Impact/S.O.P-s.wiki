@@ -1,18 +1,18 @@
  Identity and Access Management (IAM)
-1. Purpose
+# Purpose
 This document outlines the standard operating procedures for managing identities and access rights within [Organization Name]. It aims to ensure that all access to information systems is authorized, controlled, and monitored to protect against unauthorized access, data breaches, and to comply with relevant regulations and standards.
-2. Scope
+# Scope
 This SOP applies to all employees, contractors, and third-party vendors of [Organization Name] who have access to the organization's information systems and data.
-3. Definitions
+# Definitions
 IAM: Identity and Access Management, a framework of policies and technologies for ensuring that the right individuals have the appropriate access to technology resources.
 User: Any individual who has access to [Organization Name]'s information systems.
 Role: A collection of permissions associated with a particular job function.
-4. Responsibilities
+# Responsibilities
 IAM Team: Responsible for implementing, maintaining, and monitoring the IAM systems.
 Human Resources (HR): Responsible for notifying the IAM team of new hires, terminations, or changes in job roles.
 Department Heads: Responsible for requesting access for new hires and changes in access levels due to role changes.
 IT Security: Responsible for regular audits of access rights and ensuring compliance with security policies.
-5. Procedures
+# Procedures
 5.1 User Registration
 Initiation: HR sends a request to the IAM team for new user creation, including necessary details such as name, department, and job role.
 Creation: The IAM team creates the user account, assigns a default password, and sets up access based on the predefined role.
@@ -33,10 +33,10 @@ Adjustment: Any unnecessary or unauthorized access rights are revoked.
 Detection: Any unauthorized access attempts or breaches are detected by the IAM or IT Security teams.
 Investigation: The incident is investigated to determine the cause and extent of the breach.
 Resolution: Appropriate measures are taken to resolve the incident, including revoking access, resetting passwords, and implementing additional security measures as needed.
-6. Documentation and Records
+# Documentation and Records
 All IAM-related activities, including user registration, access provisioning, user termination, access reviews, and incident responses, must be documented. Records should be securely stored and accessible for audit purposes.
-7. Compliance
+# Compliance
 This SOP is designed to ensure compliance with [List applicable laws, regulations, and standards]. Regular reviews and updates will be conducted to maintain compliance with these requirements.
-8. Review and Update
+# Review and Update
 This SOP should be reviewed annually or more frequently if significant changes occur within the organization or in response to an incident. The IAM team is responsible for updating the SOP as needed.
 
